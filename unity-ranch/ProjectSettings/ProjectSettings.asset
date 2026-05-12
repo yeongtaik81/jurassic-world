@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 31
+  productGUID: d4f770ee4a8a413da5cfb9ed1e6cf201
+  companyName: Dino Frontier Ranch
+  productName: Dino Frontier Ranch
+  defaultScreenWidth: 1600
+  defaultScreenHeight: 900
+  defaultScreenWidthWeb: 1600
+  defaultScreenHeightWeb: 900
+  activeInputHandler: 2
+  m_SplashScreenBackgroundColor: {r: 0.16470589, g: 0.2509804, b: 0.18431373, a: 1}
+  m_ShowUnitySplashScreen: 0
+  m_ShowUnitySplashLogo: 0
+  AndroidTargetArchitectures: 1
+  use32BitDisplayBuffer: 1
+  resizableWindow: 1
+  fullscreenMode: 1
+  runInBackground: 1
+  muteOtherAudioSources: 0
+  vulkanEnableSetSRGBWrite: 0
+  switchNMETAOverride: 0

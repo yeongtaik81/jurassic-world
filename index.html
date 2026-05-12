@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <meta
+      name="description"
+      content="레벨에 따라 새로운 공룡을 해금하며 키우는 쥬라기 감성 농장 경영 게임"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+KR:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Dino Frontier Ranch</title>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="top-shell">
+        <section class="panel brand-card">
+          <p class="eyebrow">Cute Dino Farm Prototype</p>
+          <h1>Dino Frontier Ranch</h1>
+          <p>
+            타이니팜처럼 귀엽게 보이는 공룡 목장을 목표로, 레벨에 따라 서식지와
+            새로운 종을 해금하는 프로토타입입니다.
+          </p>
+          <div class="brand-card__chips">
+            <span class="chip">Isometric Ranch</span>
+            <span class="chip">Level Unlocks</span>
+            <span class="chip">Cozy Management</span>
+          </div>
+        </section>
+
+        <section id="overview" class="panel overview"></section>
+      </header>
+
+      <main class="layout">
+        <section class="panel ranch-panel">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Sky Ranch</p>
+              <h2>Isometric Habitat Map</h2>
+            </div>
+            <p id="nextUnlock" class="section-note"></p>
+          </div>
+
+          <div class="ranch-scene">
+            <div class="ranch-scene__sun"></div>
+            <div class="ranch-scene__cloud ranch-scene__cloud--one"></div>
+            <div class="ranch-scene__cloud ranch-scene__cloud--two"></div>
+            <div class="ranch-scene__cloud ranch-scene__cloud--three"></div>
+            <div class="ranch-scene__ridge ranch-scene__ridge--far"></div>
+            <div class="ranch-scene__ridge ranch-scene__ridge--mid"></div>
+            <div id="farmGrid" class="farm-grid"></div>
+          </div>
+        </section>
+
+        <aside class="side-stack">
+          <section class="panel">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Market Access</p>
+                <h2>Genome Market</h2>
+              </div>
+              <p class="section-note">빈 서식지에 자동 배치됩니다.</p>
+            </div>
+            <div id="speciesMarket" class="species-market"></div>
+          </section>
+
+          <section class="panel">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Objectives</p>
+                <h2>Mission Log</h2>
+              </div>
+            </div>
+            <div id="missionList" class="mission-list"></div>
+          </section>
+
+          <section class="panel">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Operations</p>
+                <h2>Control Center</h2>
+              </div>
+            </div>
+            <div id="eventLog" class="event-log"></div>
+          </section>
+        </aside>
+      </main>
+
+      <div id="toast" class="toast" aria-live="polite"></div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

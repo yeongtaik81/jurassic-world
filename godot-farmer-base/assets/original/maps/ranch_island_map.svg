@@ -1,0 +1,361 @@
+<svg width="1240" height="1240" viewBox="0 0 1240 1240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="620" y1="0" x2="620" y2="1240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9DE2FF"/>
+      <stop offset="1" stop-color="#68BAEC"/>
+    </linearGradient>
+    <linearGradient id="water" x1="620" y1="42" x2="620" y2="1198" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9FE3FF"/>
+      <stop offset="1" stop-color="#4E99D5"/>
+    </linearGradient>
+    <linearGradient id="outerGrass" x1="620" y1="122" x2="620" y2="1110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#95D859"/>
+      <stop offset="1" stop-color="#62B53C"/>
+    </linearGradient>
+    <linearGradient id="innerGrass" x1="620" y1="162" x2="620" y2="1076" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DFF8B6"/>
+      <stop offset="1" stop-color="#AFE675"/>
+    </linearGradient>
+    <linearGradient id="path" x1="620" y1="166" x2="620" y2="1078" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7B86B"/>
+      <stop offset="1" stop-color="#B88F42"/>
+    </linearGradient>
+    <linearGradient id="roofGold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFE27C"/>
+      <stop offset="1" stop-color="#D7A93A"/>
+    </linearGradient>
+    <linearGradient id="roofGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#74D26C"/>
+      <stop offset="1" stop-color="#3D8D45"/>
+    </linearGradient>
+    <linearGradient id="roofPurple" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F28EFF"/>
+      <stop offset="1" stop-color="#A74BC1"/>
+    </linearGradient>
+    <linearGradient id="roofRed" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#D3896E"/>
+      <stop offset="1" stop-color="#83462F"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#EEE4D0"/>
+      <stop offset="1" stop-color="#CAB69A"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#CAA266"/>
+      <stop offset="1" stop-color="#99652E"/>
+    </linearGradient>
+    <linearGradient id="pond" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#A5EBFF"/>
+      <stop offset="1" stop-color="#5BAFE6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1240" height="1240" fill="url(#sky)"/>
+
+  <g opacity="0.35">
+    <ellipse cx="240" cy="164" rx="124" ry="40" fill="#FFFFFF"/>
+    <ellipse cx="940" cy="118" rx="144" ry="48" fill="#FFFFFF"/>
+    <ellipse cx="1022" cy="192" rx="88" ry="30" fill="#FFFFFF"/>
+  </g>
+
+  <rect x="34" y="40" width="1172" height="1164" rx="124" fill="url(#water)"/>
+  <rect x="86" y="96" width="1068" height="1048" rx="116" fill="url(#outerGrass)"/>
+  <rect x="126" y="136" width="988" height="968" rx="96" fill="url(#innerGrass)"/>
+
+  <rect x="590" y="192" width="62" height="720" rx="28" fill="url(#path)"/>
+  <rect x="344" y="332" width="552" height="56" rx="24" fill="url(#path)"/>
+  <rect x="284" y="620" width="272" height="44" rx="20" fill="url(#path)"/>
+  <rect x="684" y="620" width="272" height="44" rx="20" fill="url(#path)"/>
+  <rect x="272" y="920" width="306" height="40" rx="18" fill="url(#path)"/>
+  <rect x="664" y="920" width="306" height="40" rx="18" fill="url(#path)"/>
+
+  <g opacity="0.22">
+    <rect x="602" y="210" width="12" height="692" rx="6" fill="#7A5B2D"/>
+    <rect x="618" y="210" width="12" height="692" rx="6" fill="#F6D88C"/>
+  </g>
+
+  <g opacity="0.18">
+    <rect x="344" y="360" width="552" height="10" rx="5" fill="#7A5B2D"/>
+    <rect x="344" y="638" width="212" height="10" rx="5" fill="#7A5B2D"/>
+    <rect x="744" y="638" width="212" height="10" rx="5" fill="#7A5B2D"/>
+  </g>
+
+  <g>
+    <rect x="438" y="106" width="366" height="236" rx="52" fill="#F5DB8D"/>
+    <rect x="462" y="146" width="320" height="186" rx="42" fill="#FFF0BA"/>
+    <rect x="520" y="72" width="202" height="120" rx="34" fill="url(#roofGold)"/>
+    <rect x="548" y="48" width="146" height="42" rx="20" fill="#B48620"/>
+    <rect x="500" y="190" width="70" height="86" rx="18" fill="#EDC981"/>
+    <rect x="584" y="176" width="74" height="108" rx="20" fill="#F8DCA2"/>
+    <rect x="672" y="190" width="72" height="86" rx="18" fill="#EDC981"/>
+    <rect x="454" y="302" width="98" height="34" rx="14" fill="#B7843C"/>
+    <rect x="690" y="302" width="98" height="34" rx="14" fill="#B7843C"/>
+    <rect x="552" y="296" width="138" height="40" rx="18" fill="#C79043"/>
+    <rect x="480" y="246" width="280" height="18" rx="9" fill="#FFFFFF" opacity="0.25"/>
+    <rect x="554" y="206" width="134" height="24" rx="12" fill="#E1C06E"/>
+    <circle cx="620" cy="214" r="18" fill="#FFF4D2"/>
+    <circle cx="620" cy="214" r="8" fill="#D6B254"/>
+    <text x="621" y="77" text-anchor="middle" font-size="20" font-family="Apple SD Gothic Neo, NanumGothic, Arial" font-weight="700" fill="#FFF8D7">연구소</text>
+  </g>
+
+  <g>
+    <rect x="170" y="180" width="220" height="172" rx="36" fill="#FFF2CD"/>
+    <rect x="194" y="154" width="172" height="64" rx="24" fill="url(#roofPurple)"/>
+    <rect x="214" y="170" width="130" height="34" rx="17" fill="#4B9E51"/>
+    <rect x="204" y="242" width="150" height="54" rx="20" fill="#F7DFB8"/>
+    <rect x="230" y="312" width="110" height="22" rx="11" fill="#5FB95D"/>
+    <rect x="204" y="216" width="156" height="8" rx="4" fill="#FFFFFF" opacity="0.32"/>
+    <circle cx="168" cy="146" r="40" fill="#C8F553"/>
+    <circle cx="210" cy="132" r="24" fill="#B7EF46"/>
+    <circle cx="248" cy="160" r="28" fill="#CBF75F"/>
+    <rect x="160" y="176" width="18" height="66" rx="9" fill="#5A8835"/>
+    <rect x="274" y="224" width="48" height="14" rx="7" fill="#FFFFFF" opacity="0.45"/>
+    <text x="279" y="192" text-anchor="middle" font-size="16" font-family="Apple SD Gothic Neo, NanumGothic, Arial" font-weight="700" fill="#FDF7FF">초식 연구</text>
+  </g>
+
+  <g>
+    <rect x="850" y="180" width="220" height="172" rx="36" fill="url(#stone)"/>
+    <rect x="874" y="154" width="172" height="64" rx="24" fill="url(#roofRed)"/>
+    <rect x="892" y="172" width="136" height="28" rx="14" fill="#87503E"/>
+    <rect x="886" y="240" width="150" height="58" rx="20" fill="#D9CBBA"/>
+    <rect x="908" y="312" width="114" height="22" rx="11" fill="#9B5841"/>
+    <rect x="886" y="216" width="156" height="8" rx="4" fill="#FFFFFF" opacity="0.24"/>
+    <circle cx="1074" cy="150" r="34" fill="#C7F26D"/>
+    <circle cx="1044" cy="132" r="22" fill="#B7ED59"/>
+    <circle cx="1098" cy="164" r="24" fill="#D3F584"/>
+    <rect x="1066" y="176" width="16" height="60" rx="8" fill="#698642"/>
+    <circle cx="910" cy="264" r="10" fill="#C0A88B"/>
+    <circle cx="1006" cy="266" r="12" fill="#B79874"/>
+    <text x="960" y="192" text-anchor="middle" font-size="16" font-family="Apple SD Gothic Neo, NanumGothic, Arial" font-weight="700" fill="#FFF2EC">육식 연구</text>
+  </g>
+
+  <g>
+    <rect x="134" y="384" width="360" height="288" rx="48" fill="#8BCB61"/>
+    <rect x="158" y="414" width="312" height="240" rx="38" fill="#D4F0A6"/>
+    <rect x="194" y="460" width="164" height="44" rx="20" fill="url(#roofGreen)"/>
+    <rect x="186" y="576" width="184" height="36" rx="18" fill="#5AAE47"/>
+    <rect x="188" y="528" width="202" height="8" rx="4" fill="#FFFFFF" opacity="0.44"/>
+    <ellipse cx="246" cy="566" rx="52" ry="34" fill="url(#pond)"/>
+    <rect x="292" y="552" width="114" height="34" rx="17" fill="#D3BF94"/>
+    <circle cx="234" cy="510" r="34" fill="#B6F451"/>
+    <circle cx="202" cy="528" r="22" fill="#CBF86D"/>
+    <circle cx="270" cy="532" r="22" fill="#CBF86D"/>
+    <rect x="226" y="536" width="16" height="72" rx="8" fill="#5D8B36"/>
+    <circle cx="394" cy="522" r="30" fill="#C4F96E"/>
+    <circle cx="366" cy="542" r="18" fill="#D7FD89"/>
+    <circle cx="420" cy="544" r="18" fill="#D7FD89"/>
+    <rect x="388" y="548" width="14" height="60" rx="7" fill="#5D8B36"/>
+    <g opacity="0.82">
+      <rect x="178" y="430" width="272" height="208" rx="32" stroke="#5E9D42" stroke-width="10"/>
+      <path d="M200 450 H428" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+      <path d="M188 516 H448" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.4"/>
+    </g>
+    <circle cx="336" cy="596" r="12" fill="#8FDB57"/>
+    <circle cx="362" cy="610" r="10" fill="#99E266"/>
+    <ellipse cx="314" cy="544" rx="18" ry="12" fill="#7BC46C"/>
+    <text x="276" y="490" text-anchor="middle" font-size="16" font-family="Apple SD Gothic Neo, NanumGothic, Arial" font-weight="700" fill="#F7FFF4">초식 우리</text>
+  </g>
+
+  <g>
+    <rect x="746" y="384" width="360" height="288" rx="48" fill="#D2B482"/>
+    <rect x="772" y="414" width="308" height="238" rx="38" fill="#EADBC4"/>
+    <rect x="834" y="462" width="176" height="46" rx="22" fill="url(#roofRed)"/>
+    <rect x="890" y="564" width="108" height="40" rx="20" fill="#B57A40"/>
+    <rect x="960" y="530" width="58" height="34" rx="16" fill="#C2A06A"/>
+    <rect x="826" y="554" width="132" height="38" rx="18" fill="#C19A6A"/>
+    <circle cx="1012" cy="516" r="18" fill="#C7AC80"/>
+    <circle cx="964" cy="594" r="16" fill="#B89263"/>
+    <circle cx="834" cy="604" r="14" fill="#B28A5D"/>
+    <rect x="792" y="430" width="268" height="200" rx="30" stroke="#A77E50" stroke-width="10"/>
+    <path d="M810 448 H1040" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.34"/>
+    <path d="M810 520 C844 480 892 510 924 472" stroke="#9A6743" stroke-width="8" stroke-linecap="round" opacity="0.55"/>
+    <path d="M928 522 C962 482 1010 512 1042 474" stroke="#9A6743" stroke-width="8" stroke-linecap="round" opacity="0.55"/>
+    <ellipse cx="938" cy="594" rx="24" ry="14" fill="#DCC8A4"/>
+    <rect x="948" y="586" width="28" height="8" rx="4" fill="#AC8A68"/>
+    <rect x="886" y="428" width="120" height="10" rx="5" fill="#FFFFFF" opacity="0.24"/>
+    <text x="922" y="492" text-anchor="middle" font-size="16" font-family="Apple SD Gothic Neo, NanumGothic, Arial" font-weight="700" fill="#FFF3E9">육식 우리</text>
+  </g>
+
+  <g>
+    <rect x="134" y="786" width="372" height="232" rx="46" fill="#8CC75C"/>
+    <rect x="164" y="818" width="316" height="176" rx="34" fill="#D8C58E"/>
+    <g opacity="0.98">
+      <polygon points="212,858 250,838 288,858 250,878" fill="#8A6B44"/>
+      <polygon points="278,858 316,838 354,858 316,878" fill="#8A6B44"/>
+      <polygon points="344,858 382,838 420,858 382,878" fill="#8A6B44"/>
+      <polygon points="212,914 250,894 288,914 250,934" fill="#8A6B44"/>
+      <polygon points="278,914 316,894 354,914 316,934" fill="#8A6B44"/>
+      <polygon points="344,914 382,894 420,914 382,934" fill="#8A6B44"/>
+    </g>
+    <g opacity="0.92" stroke-linecap="round">
+      <path d="M238 850 L250 826 L262 850" stroke="#78C74E" stroke-width="10"/>
+      <path d="M304 850 L316 826 L328 850" stroke="#78C74E" stroke-width="10"/>
+      <path d="M370 850 L382 826 L394 850" stroke="#78C74E" stroke-width="10"/>
+      <path d="M238 906 L250 882 L262 906" stroke="#5FA53D" stroke-width="10"/>
+      <path d="M304 906 L316 882 L328 906" stroke="#5FA53D" stroke-width="10"/>
+      <path d="M370 906 L382 882 L394 906" stroke="#5FA53D" stroke-width="10"/>
+    </g>
+    <rect x="406" y="818" width="40" height="128" rx="14" fill="#BE8A4E"/>
+    <rect x="382" y="790" width="88" height="38" rx="18" fill="#6EB44F"/>
+    <rect x="176" y="964" width="272" height="18" rx="9" fill="#74BC53"/>
+    <circle cx="178" cy="1018" r="34" fill="#C2F268"/>
+    <circle cx="152" cy="1042" r="22" fill="#D5FB83"/>
+    <circle cx="208" cy="1044" r="22" fill="#D5FB83"/>
+    <rect x="170" y="1046" width="16" height="92" rx="8" fill="#5C8A35"/>
+    <text x="426" y="816" text-anchor="middle" font-size="16" font-family="Apple SD Gothic Neo, NanumGothic, Arial" font-weight="700" fill="#F4FFF3">농장</text>
+  </g>
+
+  <g>
+    <rect x="734" y="786" width="372" height="232" rx="46" fill="#CCA870"/>
+    <rect x="762" y="818" width="318" height="178" rx="36" fill="#EBDABC"/>
+    <rect x="792" y="790" width="180" height="74" rx="26" fill="#8E7DE6"/>
+    <rect x="806" y="806" width="152" height="46" rx="18" fill="#FFFFFF" opacity="0.72"/>
+    <rect x="792" y="944" width="274" height="18" rx="9" fill="#B07C4D"/>
+    <rect x="824" y="872" width="114" height="54" rx="20" fill="#FFCC63"/>
+    <rect x="954" y="868" width="78" height="58" rx="20" fill="#8C5534"/>
+    <rect x="820" y="930" width="64" height="28" rx="14" fill="#CFA96C"/>
+    <rect x="900" y="930" width="64" height="28" rx="14" fill="#CFA96C"/>
+    <rect x="980" y="930" width="64" height="28" rx="14" fill="#CFA96C"/>
+    <circle cx="776" cy="874" r="30" fill="#E6F692"/>
+    <circle cx="1074" cy="874" r="28" fill="#D6F275"/>
+    <rect x="774" y="904" width="12" height="52" rx="6" fill="#5E8937"/>
+    <rect x="1068" y="900" width="12" height="56" rx="6" fill="#5E8937"/>
+    <ellipse cx="988" cy="892" rx="18" ry="12" fill="#FFF3D2"/>
+    <ellipse cx="1018" cy="896" rx="18" ry="12" fill="#FFF3D2"/>
+    <rect x="842" y="858" width="198" height="8" rx="4" fill="#FFFFFF" opacity="0.35"/>
+    <text x="882" y="833" text-anchor="middle" font-size="16" font-family="Apple SD Gothic Neo, NanumGothic, Arial" font-weight="700" fill="#F5F1FF">동물원</text>
+  </g>
+
+  <g>
+    <rect x="932" y="80" width="174" height="146" rx="34" fill="#D8B790"/>
+    <rect x="954" y="108" width="130" height="94" rx="24" fill="#F4E1C3"/>
+    <rect x="968" y="78" width="26" height="100" rx="13" fill="#C6464A"/>
+    <rect x="1044" y="78" width="26" height="100" rx="13" fill="#C6464A"/>
+    <rect x="988" y="108" width="58" height="26" rx="13" fill="#9C6B38"/>
+    <rect x="982" y="148" width="88" height="26" rx="13" fill="#B7864A"/>
+    <path d="M996 120 L1020 98 L1044 120" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1019" y="168" text-anchor="middle" font-size="15" font-family="Apple SD Gothic Neo, NanumGothic, Arial" font-weight="700" fill="#FFF3E9">배틀</text>
+  </g>
+
+  <g>
+    <rect x="570" y="654" width="100" height="64" rx="22" fill="#F4E4C5"/>
+    <ellipse cx="620" cy="688" rx="38" ry="24" fill="url(#pond)"/>
+    <rect x="614" y="630" width="12" height="32" rx="6" fill="#A98A57"/>
+    <rect x="560" y="718" width="120" height="24" rx="12" fill="#67B548"/>
+    <g opacity="0.92">
+      <circle cx="548" cy="706" r="6" fill="#FBE4EE"/>
+      <circle cx="572" cy="698" r="6" fill="#FFF5A6"/>
+      <circle cx="596" cy="694" r="6" fill="#FBE4EE"/>
+      <circle cx="644" cy="694" r="6" fill="#FFF5A6"/>
+      <circle cx="668" cy="700" r="6" fill="#FBE4EE"/>
+      <circle cx="692" cy="708" r="6" fill="#FFF5A6"/>
+    </g>
+  </g>
+
+  <g opacity="0.9">
+    <rect x="446" y="364" width="36" height="14" rx="7" fill="#FBE6A6"/>
+    <rect x="498" y="364" width="36" height="14" rx="7" fill="#F7C3D7"/>
+    <rect x="550" y="364" width="36" height="14" rx="7" fill="#B7F28C"/>
+    <rect x="602" y="364" width="36" height="14" rx="7" fill="#FBE6A6"/>
+    <rect x="654" y="364" width="36" height="14" rx="7" fill="#F7C3D7"/>
+    <rect x="706" y="364" width="36" height="14" rx="7" fill="#B7F28C"/>
+    <rect x="758" y="364" width="36" height="14" rx="7" fill="#FBE6A6"/>
+  </g>
+
+  <g opacity="0.84" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round">
+    <path d="M186 710 C240 682 310 686 360 712"/>
+    <path d="M884 706 C940 682 1010 686 1058 712"/>
+    <path d="M202 998 C256 970 328 972 394 1004"/>
+    <path d="M844 998 C904 970 978 972 1044 1004"/>
+  </g>
+
+  <g opacity="0.76">
+    <circle cx="620" cy="240" r="8" fill="#F1D48A"/>
+    <circle cx="620" cy="286" r="8" fill="#F1D48A"/>
+    <circle cx="620" cy="432" r="8" fill="#F1D48A"/>
+    <circle cx="620" cy="482" r="8" fill="#F1D48A"/>
+    <circle cx="620" cy="534" r="8" fill="#F1D48A"/>
+    <circle cx="620" cy="586" r="8" fill="#F1D48A"/>
+    <circle cx="620" cy="808" r="8" fill="#F1D48A"/>
+    <circle cx="620" cy="860" r="8" fill="#F1D48A"/>
+    <circle cx="620" cy="972" r="8" fill="#F1D48A"/>
+  </g>
+
+  <g>
+    <rect x="520" y="840" width="104" height="66" rx="18" fill="#FFF0B8"/>
+    <rect x="536" y="818" width="72" height="28" rx="14" fill="#F2A3D0"/>
+    <rect x="546" y="852" width="22" height="22" rx="8" fill="#F7D26B"/>
+    <rect x="576" y="852" width="22" height="22" rx="8" fill="#8AD6F7"/>
+    <rect x="546" y="880" width="52" height="8" rx="4" fill="#FFFFFF" opacity="0.55"/>
+    <text x="572" y="835" text-anchor="middle" font-size="14" font-family="Arial Rounded MT Bold, Arial" font-weight="700" fill="#FFFFFF">SHOP</text>
+  </g>
+
+  <g>
+    <rect x="692" y="840" width="104" height="66" rx="18" fill="#F1E6D7"/>
+    <rect x="708" y="818" width="72" height="28" rx="14" fill="#82B7F3"/>
+    <rect x="718" y="852" width="22" height="22" rx="8" fill="#D1A676"/>
+    <rect x="748" y="852" width="22" height="22" rx="8" fill="#A87750"/>
+    <rect x="718" y="880" width="52" height="8" rx="4" fill="#FFFFFF" opacity="0.55"/>
+    <text x="744" y="835" text-anchor="middle" font-size="14" font-family="Arial Rounded MT Bold, Arial" font-weight="700" fill="#FFFFFF">CARE</text>
+  </g>
+
+  <g opacity="0.86">
+    <circle cx="948" cy="116" r="12" fill="#FFEA76"/>
+    <circle cx="968" cy="100" r="12" fill="#FF93A0"/>
+    <circle cx="990" cy="120" r="12" fill="#8FD8FF"/>
+    <path d="M948 128 L948 148" stroke="#99704A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M968 112 L968 148" stroke="#99704A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M990 132 L990 148" stroke="#99704A" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g opacity="0.92">
+    <rect x="96" y="486" width="90" height="196" rx="32" fill="url(#pond)"/>
+    <rect x="1054" y="488" width="90" height="196" rx="32" fill="url(#pond)"/>
+  </g>
+
+  <g opacity="0.78">
+    <circle cx="364" cy="314" r="6" fill="#FBE4EE"/>
+    <circle cx="388" cy="316" r="6" fill="#FFF5A6"/>
+    <circle cx="412" cy="314" r="6" fill="#FBE4EE"/>
+    <circle cx="834" cy="314" r="6" fill="#FBE4EE"/>
+    <circle cx="858" cy="316" r="6" fill="#FFF5A6"/>
+    <circle cx="882" cy="314" r="6" fill="#FBE4EE"/>
+    <circle cx="506" cy="610" r="6" fill="#FBE4EE"/>
+    <circle cx="530" cy="612" r="6" fill="#FFF5A6"/>
+    <circle cx="554" cy="610" r="6" fill="#FBE4EE"/>
+    <circle cx="686" cy="610" r="6" fill="#FBE4EE"/>
+    <circle cx="710" cy="612" r="6" fill="#FFF5A6"/>
+    <circle cx="734" cy="610" r="6" fill="#FBE4EE"/>
+  </g>
+
+  <g opacity="0.86">
+    <circle cx="470" cy="738" r="5" fill="#FBE4EE"/>
+    <circle cx="490" cy="730" r="5" fill="#FFF5A6"/>
+    <circle cx="510" cy="738" r="5" fill="#FBE4EE"/>
+    <circle cx="730" cy="738" r="5" fill="#FBE4EE"/>
+    <circle cx="750" cy="730" r="5" fill="#FFF5A6"/>
+    <circle cx="770" cy="738" r="5" fill="#FBE4EE"/>
+    <circle cx="278" cy="736" r="5" fill="#FFF5A6"/>
+    <circle cx="300" cy="728" r="5" fill="#FBE4EE"/>
+    <circle cx="322" cy="736" r="5" fill="#FFF5A6"/>
+    <circle cx="930" cy="736" r="5" fill="#FFF5A6"/>
+    <circle cx="952" cy="728" r="5" fill="#FBE4EE"/>
+    <circle cx="974" cy="736" r="5" fill="#FFF5A6"/>
+  </g>
+
+  <g opacity="0.84" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round">
+    <path d="M450 980 C498 956 560 958 612 984"/>
+    <path d="M628 980 C680 956 742 958 790 984"/>
+  </g>
+
+  <g opacity="0.88">
+    <rect x="438" y="1000" width="46" height="16" rx="8" fill="#7AC55A"/>
+    <circle cx="434" cy="1008" r="6" fill="#FBE4EE"/>
+    <circle cx="454" cy="1004" r="6" fill="#FFF5A6"/>
+    <circle cx="476" cy="1008" r="6" fill="#FBE4EE"/>
+    <rect x="756" y="1000" width="46" height="16" rx="8" fill="#7AC55A"/>
+    <circle cx="752" cy="1008" r="6" fill="#FBE4EE"/>
+    <circle cx="772" cy="1004" r="6" fill="#FFF5A6"/>
+    <circle cx="794" cy="1008" r="6" fill="#FBE4EE"/>
+  </g>
+</svg>

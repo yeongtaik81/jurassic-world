@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unity Ranch Image Gen"
+  short_description: "Generate Tiny Farm style art assets for the Unity ranch prototype"
+  default_prompt: "Use $unity-ranch-imagegen to generate or edit cute mobile-ranch PNG art for the Unity prototype. Prefer the built-in image_gen tool, save finals into Assets/Resources/Art, update load paths if versioned filenames are introduced, and rerun Unity batch screenshot verification after integration."

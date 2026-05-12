@@ -2,7 +2,13 @@ node_modules
 dist
 .DS_Store
 .playwright-cli/
-output/
+output/*
+!output/playwright/
+output/playwright/*
+!output/playwright/*.png
+!output/playwright/inspect/
+output/playwright/inspect/*
+!output/playwright/inspect/*.png
 unity-ranch/[Ll]ibrary
 unity-ranch/[Tt]emp
 unity-ranch/[Oo]bj
